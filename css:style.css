@@ -1,0 +1,6 @@
+[
+  {
+    "old_string": "/* Custom Animations */\n@keyframes fadeInUp {\n    from {\n        opacity: 0;\n        transform: translate3d(0, 40px, 0);\n    }\n    to {\n        opacity: 1;\n        transform: translate3d(0, 0, 0);\n    }\n}\n\n.animate-fade-in-up {\n    animation: fadeInUp 0.8s ease-out forwards;\n}\n\n/* Smooth Scrolling */",
+    "new_string": "/* Custom Animations */\n@keyframes fadeInUp {\n    from {\n        opacity: 0;\n        transform: translate3d(0, 40px, 0);\n    }\n    to {\n        opacity: 1;\n        transform: translate3d(0, 0, 0);\n    }\n}\n\n@keyframes sheen {\n    0% {\n        transform: translateX(-100%) skewX(-15deg);\n    }\n    100% {\n        transform: translateX(200%) skewX(-15deg);\n    }\n}\n\n.animate-fade-in-up {\n    animation: fadeInUp 0.8s ease-out forwards;\n}\n\n/* Sheen Effect Class */\n.hover-sheen {\n    position: relative;\n    overflow: hidden;\n}\n.hover-sheen::after {\n    content: '';\n    position: absolute;\n    top: 0;\n    left: 0;\n    width: 50%;\n    height: 100%;\n    background: linear-gradient(to right, rgba(255,255,255,0) 0%, rgba(255,255,255,0.3) 50%, rgba(255,255,255,0) 100%);\n    transform: translateX(-150%) skewX(-15deg);\n    transition: transform 0.5s;\n    pointer-events: none;\n}\n.hover-sheen:hover::after {\n    animation: sheen 0.6s;\n}\n\n/* Smooth Scrolling */"
+  }
+]
